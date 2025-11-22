@@ -1,212 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Portfolio</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tiya Khatri – Portfolio</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: linear-gradient(135deg, #ffe3ff, #e3d4ff);
-            color: #1f1f29;
-        }
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-        header {
-            background: linear-gradient(135deg, #6a00f4, #b100e8);
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
-            transform: perspective(800px) translateZ(10px);
-        }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
 
-        header img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
-            border: 4px solid white;
-            object-fit: cover;
-        }
+    body {
+        background: #0b0f19;
+        color: #e6e6e6;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
 
-        header h1 {
-            font-size: 32px;
-            margin-top: 20px;
-            font-weight: bold;
-        }
+    .neon {
+        color: #45ff81;
+        text-shadow: 0 0 10px #45ff81, 0 0 20px #45ff81;
+    }
 
-        header p {
-            font-size: 18px;
-            opacity: 0.9;
-        }
+    header {
+        width: 100%;
+        padding: 60px 20px;
+        text-align: center;
+        background: linear-gradient(135deg, #0b0f19, #101728, #0b0f19);
+        border-bottom: 1px solid #1f2937;
+    }
 
-        .container {
-            width: 90%;
-            max-width: 1050px;
-            margin: auto;
-            padding: 30px 0;
-        }
+    header img {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #45ff81;
+        box-shadow: 0 0 25px #45ff8170;
+        margin-bottom: 20px;
+    }
 
-        .section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 28px;
-            border-radius: 18px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-            transform: perspective(900px) translateZ(15px);
-        }
+    header h1 {
+        font-size: 2.3rem;
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
 
-        .section h2 {
-            margin-bottom: 12px;
-            color: #111827;
-            border-left: 5px solid #3b82f6;
-            padding-left: 10px;
-        }
+    header p {
+        opacity: 0.9;
+        font-size: 1.05rem;
+    }
 
-        .side-image {
-            float: right;
-            width: 200px;
-            height: auto;
-            border-radius: 12px;
-            margin-left: 18px;
-            margin-bottom: 10px;
-            object-fit: cover;
-        }
+    .section {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.07);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 25px #00000070;
+    }
 
-        .skills-box {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+    h2 {
+        margin-bottom: 15px;
+        font-size: 1.6rem;
+        color: #45ff81;
+        letter-spacing: 0.5px;
+        border-left: 4px solid #45ff81;
+        padding-left: 10px;
+    }
 
-        .skill {
-            background: #e3e8ff;
-            padding: 10px 16px;
-            border-radius: 10px;
-            font-weight: 600;
-        }
+    ul {
+        padding-left: 20px;
+    }
 
-        footer {
-            background: #6a00f4;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-            box-shadow: 0 -6px 20px rgba(0,0,0,0.2);
-        }
+    a {
+        color: #45ff81;
+        text-decoration: none;
+    }
 
-        @media (max-width: 768px) {
-            .side-image {
-                float: none;
-                width: 100%;
-                margin: 0 0 15px 0;
-            }
-        }
-    </style>
+    a:hover {
+        opacity: 0.8;
+    }
+</style>
 </head>
+
 <body>
 
 <header>
-    <img src="https://image2url.com/images/1763372298638-96c89aab-c466-457c-bb42-327d18e7e7e1.jpg" alt="Profile Photo">
-    <h1>Tiya Khatri</h1>
-    <p>Physiotherapy Student (1st Year) | Aspiring Physiotherapist | Passionate About Human Anatomy & Rehab</p>
+    <img src="YOUR_IMAGE_URL_HERE" alt="Tiya Khatri Photo">
+    <h1 class="neon">Tiya Khatri</h1>
+    <p>Phagwara, Punjab · 9588793981 · <a href="mailto:tiyakhatri1005@gmail.com">tiyakhatri1005@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/tiya-khatri-94a432388">LinkedIn Profile</a></p>
 </header>
 
-<div class="container">
-
-    <div class="section">
-        <h2>About Me</h2>
-        <p>
-            I am Tiya Khatri, a first-year physiotherapy student with a growing passion for human movement, rehabilitation, and patient-centered care. I enjoy exploring how therapy, exercise science, and clinical skills come together to help people live healthier and pain‑free lives. My interests include musculoskeletal physiotherapy, sports rehab, and understanding how small changes in movement can create big improvements in quality of life.
-        </p>
-    </div>
-
-    <div class="section">
-        <h2>Experience</h2>
-        <img src="dp.jpg" class="side-image" alt="Experience Photo">
-        <p>
-            Add detailed information about your internships, work experience, leadership roles,
-            freelance work, or projects you have contributed to. You can use bullet points:
-        </p>
-
-        <ul>
-            <li>Physiotherapy Student • Academic & Practical Training • 2025</li>
-            <li>Hands‑on exposure to basic physiotherapy assessments and modalities</li>
-            <li>Developing strong communication and patient‑interaction skills</li>
-            <li>Actively learning anatomy, biomechanics, and therapeutic exercises</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Skills</h2>
-        <img src="dp.jpg" class="side-image" alt="Skills Photo">
-        <div class="skills-box">
-            <span class="skill">Anatomy Knowledge</span>
-            <span class="skill">Patient Handling</span>
-            <span class="skill">Clinical Observation</span>
-            <span class="skill">Communication</span>
-            <span class="skill">Teamwork</span>
-            <span class="skill">Documentation</span>
-            <span class="skill">Problem Solving</span>
-        </div>
-    </div>
-
-    <div class="section">
-        <h2>Projects</h2>
-        <p>Add any major projects you worked on:</p>
-        <ul>
-            <li><strong>Project Name</strong> — brief description + what you solved + link if available</li>
-            <li><strong>Project Name</strong> — technologies used + what impact it created</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Contact</h2>
-        <p>Email: tiyakhatri1005@gmail.com</p>
-        <p>Phone: +91 9588793981</p>
-        <p>LinkedIn / GitHub / Portfolio links here</p>
-        </div>
-
-    <div class="section">
-        <h2>Certifications & Workshops</h2>
-        <ul>
-            <li>Basic Life Support (BLS) – Hands‑on introduction to emergency response</li>
-            <li>Posture & Ergonomics Workshop – Understanding workplace posture correction</li>
-            <li>Introductory Seminar on Sports Injury Prevention – Basics of taping & warm‑up science</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Academic Coursework</h2>
-        <p>Some of the subjects I am currently studying as part of my physiotherapy program:</p>
-        <ul>
-            <li>Human Anatomy</li>
-            <li>Physiology</li>
-            <li>Biomechanics</li>
-            <li>Exercise Therapy</li>
-            <li>Electrotherapy</li>
-            <li>Community Health</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Interests</h2>
-        <p>I love staying active and exploring areas that help me grow professionally and personally. Some of my interests include:</p>
-        <ul>
-            <li>Sports injuries and rehabilitation</li>
-            <li>Understanding human movement</li>
-            <li>Fitness and strength training</li>
-            <li>Public speaking and communication</li>
-            <li>Content creation and creative design</li>
-        </ul>
-    </div>
-
+<div class="section">
+    <h2>Personal Summary</h2>
+    <p>
+        A dedicated and motivated Bachelor of Physiotherapy student aspiring to develop a strong foundation in physiotherapeutic techniques, patient care, and rehabilitation. Seeking opportunities to gain practical clinical and hospital experience to enhance my skills and contribute effectively to the healthcare sector.
+    </p>
 </div>
 
-<footer>
-    © 2025 Tiya Khatri — All Rights Reserved
-</footer>
+<div class="section">
+    <h2>Skills & Abilities</h2>
+    <ul>
+        <li>Good understanding of basic anatomy and body movements</li>
+        <li>Clear communication and easy to work with</li>
+        <li>Quick learner and always curious about new techniques</li>
+        <li>Organised and able to manage tasks well</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>Experience</h2>
+    <p><strong>Physiotherapy (08/2025 – Current)</strong><br>Learning, Phagwara</p>
+</div>
+
+<div class="section">
+    <h2>Education</h2>
+    <p><strong>Lovely Professional University</strong><br>
+        Bachelor of Physiotherapy  
+        <br>· First year (2025–present)  
+        <br>· Expected graduation: 2029  
+    </p>
+
+    <p><strong>Senior Secondary (Class 12 – CBSE)</strong><br>
+        Percentage: 82%
+    </p>
+
+    <p><strong>Secondary (Class 10 – CBSE)</strong><br>
+        Percentage: 85%
+    </p>
+
+    <p><strong>IELTS Academic:</strong> 7.5 bands</p>
+</div>
+
+<div class="section">
+    <h2>Future Goals</h2>
+    <p>
+        To pursue a Master's in Physiotherapy (MPT) while gaining clinical experience abroad, with a focus on rehabilitation and advanced physical therapy methods. To achieve awards and certifications in academic excellence, intern award during clinical posting and manual therapy techniques, dry needling, exercise therapy and rehabilitation.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Hobbies & Interests</h2>
+    <ul>
+        <li>Human anatomy exploration & health sciences reading</li>
+        <li>Interest in rehabilitation exercises and posture correction</li>
+        <li>Learning about sports medicine and injury prevention</li>
+    </ul>
+</div>
 
 </body>
 </html>
