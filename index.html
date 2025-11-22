@@ -1,161 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Tiya Khatri – Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiya Khatri – Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-
+  <style>
     * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
     }
 
     body {
-        background: #0b0f19;
-        color: #e6e6e6;
-        line-height: 1.6;
-        overflow-x: hidden;
+      background: #f6f8fb;
+      color: #1a1a1a;
+      overflow-x: hidden;
     }
 
-    .neon {
-        color: #45ff81;
-        text-shadow: 0 0 10px #45ff81, 0 0 20px #45ff81;
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      text-align: center;
+      background: radial-gradient(circle at top, #ffffff, #e8eef5 60%);
     }
 
-    header {
-        width: 100%;
-        padding: 60px 20px;
-        text-align: center;
-        background: linear-gradient(135deg, #0b0f19, #101728, #0b0f19);
-        border-bottom: 1px solid #1f2937;
+    .hero-content {
+      max-width: 700px;
+      animation: fadeUp 1.4s ease;
     }
 
-    header img {
-        width: 160px;
-        height: 160px;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 3px solid #45ff81;
-        box-shadow: 0 0 25px #45ff8170;
-        margin-bottom: 20px;
+    .hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 3px solid #bde3d1;
+      margin-bottom: 20px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
     }
 
-    header h1 {
-        font-size: 2.3rem;
-        letter-spacing: 1px;
-        font-weight: 600;
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #1a1a1a;
     }
 
-    header p {
-        opacity: 0.9;
-        font-size: 1.05rem;
+    .hero p {
+      opacity: 0.8;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
     }
 
+    .btn-main {
+      color: #ffffff;
+      background: #7cc9a3;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-main:hover {
+      opacity: 0.85;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Sections */
     .section {
-        max-width: 900px;
-        margin: 50px auto;
-        padding: 30px;
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.07);
-        border-radius: 15px;
-        backdrop-filter: blur(10px);
-        box-shadow: 0 0 25px #00000070;
+      padding: 80px 20px;
+      max-width: 950px;
+      margin: auto;
     }
 
-    h2 {
-        margin-bottom: 15px;
-        font-size: 1.6rem;
-        color: #45ff81;
-        letter-spacing: 0.5px;
-        border-left: 4px solid #45ff81;
-        padding-left: 10px;
+    h2.section-title {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      font-weight: 700;
+      color: #7cc9a3;
     }
 
-    ul {
-        padding-left: 20px;
+    /* Glass Cards */
+    .card {
+      background: rgba(255, 255, 255, 0.5);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(15px);
+      transition: 0.3s;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
     }
 
-    a {
-        color: #45ff81;
-        text-decoration: none;
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
     }
 
-    a:hover {
-        opacity: 0.8;
-    }
-</style>
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
 </head>
-
 <body>
 
-<header>
-    <img src="YOUR_IMAGE_URL_HERE" alt="Tiya Khatri Photo">
-    <h1 class="neon">Tiya Khatri</h1>
-    <p>Phagwara, Punjab · 9588793981 · <a href="mailto:tiyakhatri1005@gmail.com">tiyakhatri1005@gmail.com</a></p>
-    <p><a href="https://www.linkedin.com/in/tiya-khatri-94a432388">LinkedIn Profile</a></p>
-</header>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <img src="https://image2url.com/images/1763372298638-96c89aab-c466-457c-bb42-327d18e7e7e1.jpg" />
+      <h1>Tiya Khatri</h1>
+      <p>BPT Student • Lovely Professional University</p>
+      <a class="btn-main" href="#about">Explore Portfolio</a>
+    </div>
+  </section>
 
-<div class="section">
-    <h2>Personal Summary</h2>
-    <p>
-        A dedicated and motivated Bachelor of Physiotherapy student aspiring to develop a strong foundation in physiotherapeutic techniques, patient care, and rehabilitation. Seeking opportunities to gain practical clinical and hospital experience to enhance my skills and contribute effectively to the healthcare sector.
-    </p>
-</div>
+  <!-- EXTRA SECTIONS ADDED BELOW -->
 
-<div class="section">
-    <h2>Skills & Abilities</h2>
-    <ul>
-        <li>Good understanding of basic anatomy and body movements</li>
-        <li>Clear communication and easy to work with</li>
-        <li>Quick learner and always curious about new techniques</li>
-        <li>Organised and able to manage tasks well</li>
-    </ul>
-</div>
+  <section class="section" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+      <p>I am a focused and motivated Bachelor of Physiotherapy student passionate about anatomy, rehabilitation, and patient-focused healthcare. My goal is to build strong clinical skills and gain exposure to modern physiotherapy practices.</p>
+    </div>
+  </section>
 
-<div class="section">
-    <h2>Experience</h2>
-    <p><strong>Physiotherapy (08/2025 – Current)</strong><br>Learning, Phagwara</p>
-</div>
+  <!-- SKILLS -->
+  <section class="section">
+    <h2 class="section-title">Skills</h2>
+    <div class="card">
+      <ul>
+        <li>Strong foundation in anatomy & body mechanics</li>
+        <li>Good communication & patient interaction</li>
+        <li>Quick learning & observational ability</li>
+        <li>Organised, disciplined, and responsible</li>
+      </ul>
+    </div>
+  </section>
 
-<div class="section">
-    <h2>Education</h2>
-    <p><strong>Lovely Professional University</strong><br>
-        Bachelor of Physiotherapy  
-        <br>· First year (2025–present)  
-        <br>· Expected graduation: 2029  
-    </p>
+  <!-- EXPERIENCE -->
+  <section class="section">
+    <h2 class="section-title">Experience</h2>
+    <div class="card">
+      <h3>Bachelor of Physiotherapy Training (2025–Present)</h3>
+      <p>Lovely Professional University</p>
+      <ul>
+        <li>Practicing basics of exercise therapy & assessment</li>
+        <li>Learning patient communication & observation skills</li>
+        <li>Developing early understanding of rehabilitation approaches</li>
+      </ul>
+    </div>
+  </section>
 
-    <p><strong>Senior Secondary (Class 12 – CBSE)</strong><br>
-        Percentage: 82%
-    </p>
+  <!-- EDUCATION -->
+  <section class="section">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+      <p><strong>BPT – Lovely Professional University</strong><br>2025–Present</p>
+      <p><strong>Class 12 (CBSE):</strong> 82%</p>
+      <p><strong>Class 10 (CBSE):</strong> 85%</p>
+      <p><strong>IELTS:</strong> 7.5 Bands</p>
+    </div>
+  </section>
 
-    <p><strong>Secondary (Class 10 – CBSE)</strong><br>
-        Percentage: 85%
-    </p>
+  <!-- INTERESTS -->
+  <section class="section">
+    <h2 class="section-title">Interests</h2>
+    <div class="card">
+      <ul>
+        <li>Biomechanics & anatomy</li>
+        <li>Posture correction & flexibility</li>
+        <li>Sports injury science</li>
+        <li>Health & medical research content</li>
+      </ul>
+    </div>
+  </section>
 
-    <p><strong>IELTS Academic:</strong> 7.5 bands</p>
-</div>
+  
+  <!-- PROJECTS -->
+  <section class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="card">
+      <p>No major academic projects yet — but currently building foundational skills in anatomy, physiology, and basic physiotherapy assessment.</p>
+      <p>Planning to work on mini projects like posture analysis, exercise plans, and rehab-based research summaries.</p>
+    </div>
+  </section>
 
-<div class="section">
-    <h2>Future Goals</h2>
-    <p>
-        To pursue a Master's in Physiotherapy (MPT) while gaining clinical experience abroad, with a focus on rehabilitation and advanced physical therapy methods. To achieve awards and certifications in academic excellence, intern award during clinical posting and manual therapy techniques, dry needling, exercise therapy and rehabilitation.
-    </p>
-</div>
+  <!-- CERTIFICATIONS -->
+  <section class="section">
+    <h2 class="section-title">Certifications</h2>
+    <div class="card">
+      <ul>
+        <li>IELTS Academic – 7.5 Bands</li>
+        <li>Online workshops (Planned): Basics of Exercise Therapy, Sports Injury Prevention, Manual Therapy Intro</li>
+      </ul>
+    </div>
+  </section>
 
-<div class="section">
-    <h2>Hobbies & Interests</h2>
-    <ul>
-        <li>Human anatomy exploration & health sciences reading</li>
-        <li>Interest in rehabilitation exercises and posture correction</li>
-        <li>Learning about sports medicine and injury prevention</li>
-    </ul>
-</div>
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+      <p><strong>Phone:</strong> 9588793981</p>
+      <p><strong>Email:</strong> tiyakhatri1005@gmail.com</p>
+      <p><strong>LinkedIn:</strong> linkedin.com/in/tiya-khatri-94a432388</p>
+    </div>
+  </section>
 
 </body>
 </html>
